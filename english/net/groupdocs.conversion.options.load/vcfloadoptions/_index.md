@@ -3,7 +3,7 @@ title: VcfLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading Vcf documents.
 type: docs
-weight: 2920
+weight: 2960
 url: /net/groupdocs.conversion.options.load/vcfloadoptions/
 ---
 

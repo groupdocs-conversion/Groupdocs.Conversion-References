@@ -21,7 +21,13 @@ public int CompareTo(object obj)
 
 ### Return Value
 
-zero if equal
+zero if equal; a negative number if this object orders before *obj*; a positive number if it orders after it or *obj* is null
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | *obj* is not an [`Enumeration`](../../enumeration). |
 
 ### See Also
 

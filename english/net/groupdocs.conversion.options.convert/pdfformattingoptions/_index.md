@@ -3,7 +3,7 @@ title: PdfFormattingOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Defines Pdf formatting options.
 type: docs
-weight: 2110
+weight: 2140
 url: /net/groupdocs.conversion.options.convert/pdfformattingoptions/
 ---
 

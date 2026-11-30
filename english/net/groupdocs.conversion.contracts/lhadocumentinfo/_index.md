@@ -3,7 +3,7 @@ title: LhaDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains compression document metadata
 type: docs
-weight: 380
+weight: 390
 url: /net/groupdocs.conversion.contracts/lhadocumentinfo/
 ---
 

@@ -3,7 +3,7 @@ title: SpreadsheetPrintComments
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents the way comments are printed with the sheet.
 type: docs
-weight: 2850
+weight: 2890
 url: /net/groupdocs.conversion.options.load/spreadsheetprintcomments/
 ---
 

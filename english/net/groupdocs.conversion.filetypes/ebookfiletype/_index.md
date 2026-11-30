@@ -3,7 +3,7 @@ title: EBookFileType
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Defines EBook documents. Includes the following file types Epub./ebookfiletype/epubMobi./ebookfiletype/mobiAzw3./ebookfiletype/azw3
 type: docs
-weight: 1110
+weight: 1130
 url: /net/groupdocs.conversion.filetypes/ebookfiletype/
 ---
 

@@ -3,7 +3,7 @@ title: InvalidConverterSettingsException
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Thrown if provided converter settings are invalid
 type: docs
-weight: 1010
+weight: 1020
 url: /net/groupdocs.conversion.exceptions/invalidconvertersettingsexception/
 ---
 

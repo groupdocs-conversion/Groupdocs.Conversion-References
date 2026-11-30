@@ -3,7 +3,7 @@ title: PsdDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Psd document metadata
 type: docs
-weight: 550
+weight: 560
 url: /net/groupdocs.conversion.contracts/psddocumentinfo/
 ---
 

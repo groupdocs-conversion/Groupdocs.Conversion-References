@@ -3,7 +3,7 @@ title: ZstDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Zst document metadata
 type: docs
-weight: 840
+weight: 850
 url: /net/groupdocs.conversion.contracts/zstdocumentinfo/
 ---
 

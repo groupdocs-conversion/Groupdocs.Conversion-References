@@ -3,7 +3,7 @@ title: IConvertOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents convert options
 type: docs
-weight: 1850
+weight: 1880
 url: /net/groupdocs.conversion.options.convert/iconvertoptions/
 ---
 

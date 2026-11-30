@@ -3,7 +3,7 @@ title: WhitelistedResources
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Gets or sets the absolute URI prefixes of the external resources that load while SkipExternalResourcesgroupdocs.conversion.options.load/emailloadoptions/skipexternalresources is true.
 type: docs
-weight: 300
+weight: 310
 url: /net/groupdocs.conversion.options.load/emailloadoptions/whitelistedresources/
 ---
 

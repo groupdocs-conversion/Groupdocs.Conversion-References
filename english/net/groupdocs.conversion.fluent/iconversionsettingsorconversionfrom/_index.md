@@ -3,7 +3,7 @@ title: IConversionSettingsOrConversionFrom
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Conversion settings or conversion source
 type: docs
-weight: 1550
+weight: 1570
 url: /net/groupdocs.conversion.fluent/iconversionsettingsorconversionfrom/
 ---
 

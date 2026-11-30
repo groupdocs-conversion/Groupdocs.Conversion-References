@@ -3,7 +3,7 @@ title: IConversionOptionsOrHandlerSetup
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Conversion options or conversion handler setup.
 type: docs
-weight: 1530
+weight: 1550
 url: /net/groupdocs.conversion.fluent/iconversionoptionsorhandlersetup/
 ---
 

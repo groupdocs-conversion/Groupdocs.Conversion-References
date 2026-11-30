@@ -3,7 +3,7 @@ title: TarDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Tar document metadata
 type: docs
-weight: 630
+weight: 640
 url: /net/groupdocs.conversion.contracts/tardocumentinfo/
 ---
 

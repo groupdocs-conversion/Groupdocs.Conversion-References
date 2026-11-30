@@ -3,7 +3,7 @@ title: FontLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading Font documents.
 type: docs
-weight: 2540
+weight: 2580
 url: /net/groupdocs.conversion.options.load/fontloadoptions/
 ---
 

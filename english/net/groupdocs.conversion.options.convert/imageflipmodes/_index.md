@@ -3,7 +3,7 @@ title: ImageFlipModes
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Describes image flip modes.
 type: docs
-weight: 1960
+weight: 1990
 url: /net/groupdocs.conversion.options.convert/imageflipmodes/
 ---
 

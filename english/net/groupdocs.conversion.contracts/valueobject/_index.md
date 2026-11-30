@@ -3,7 +3,7 @@ title: ValueObject
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Abstract value object class.
 type: docs
-weight: 700
+weight: 710
 url: /net/groupdocs.conversion.contracts/valueobject/
 ---
 

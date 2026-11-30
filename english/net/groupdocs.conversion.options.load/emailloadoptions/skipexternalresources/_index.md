@@ -3,7 +3,7 @@ title: SkipExternalResources
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Gets or sets whether external resources are denied. Default true.
 type: docs
-weight: 270
+weight: 280
 url: /net/groupdocs.conversion.options.load/emailloadoptions/skipexternalresources/
 ---
 

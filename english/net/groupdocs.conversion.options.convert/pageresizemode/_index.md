@@ -3,7 +3,7 @@ title: PageResizeMode
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Specifies how content should be scaled when page size is changed
 type: docs
-weight: 2050
+weight: 2080
 url: /net/groupdocs.conversion.options.convert/pageresizemode/
 ---
 

@@ -3,7 +3,7 @@ title: AttachmentIcon
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents an attachment icon configuration for email attachments.
 type: docs
-weight: 2380
+weight: 2410
 url: /net/groupdocs.conversion.options.load/attachmenticon/
 ---
 

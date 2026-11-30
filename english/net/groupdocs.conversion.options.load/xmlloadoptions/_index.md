@@ -3,7 +3,7 @@ title: XmlLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading XML documents.
 type: docs
-weight: 2990
+weight: 3030
 url: /net/groupdocs.conversion.options.load/xmlloadoptions/
 ---
 

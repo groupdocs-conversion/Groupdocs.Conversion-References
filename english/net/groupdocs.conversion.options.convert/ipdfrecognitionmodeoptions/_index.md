@@ -3,7 +3,7 @@ title: IPdfRecognitionModeOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents convert options that control recognition mode when converting from PDF
 type: docs
-weight: 1910
+weight: 1940
 url: /net/groupdocs.conversion.options.convert/ipdfrecognitionmodeoptions/
 ---
 

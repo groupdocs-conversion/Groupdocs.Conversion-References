@@ -3,7 +3,7 @@ title: WordProcessingLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading WordProcessing documents.
 type: docs
-weight: 2980
+weight: 3020
 url: /net/groupdocs.conversion.options.load/wordprocessingloadoptions/
 ---
 

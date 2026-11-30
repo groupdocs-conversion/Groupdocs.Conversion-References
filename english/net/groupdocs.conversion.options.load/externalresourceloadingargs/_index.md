@@ -3,7 +3,7 @@ title: ExternalResourceLoadingArgs
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Describes a resource passed to OnLoading./iexternalresourcehandler/onloading.
 type: docs
-weight: 2520
+weight: 2560
 url: /net/groupdocs.conversion.options.load/externalresourceloadingargs/
 ---
 

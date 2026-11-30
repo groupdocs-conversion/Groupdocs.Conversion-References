@@ -3,7 +3,7 @@ title: IResourceLoadingOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents the options that control which external resources a document may load.
 type: docs
-weight: 2670
+weight: 2710
 url: /net/groupdocs.conversion.options.load/iresourceloadingoptions/
 ---
 

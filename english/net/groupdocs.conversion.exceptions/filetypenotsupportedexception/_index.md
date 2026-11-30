@@ -3,7 +3,7 @@ title: FileTypeNotSupportedException
 second_title: GroupDocs.Conversion for .NET API Reference
 description: GroupDocs exception thrown when the file type is not supported
 type: docs
-weight: 960
+weight: 970
 url: /net/groupdocs.conversion.exceptions/filetypenotsupportedexception/
 ---
 

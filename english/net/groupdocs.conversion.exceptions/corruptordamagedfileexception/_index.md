@@ -3,7 +3,7 @@ title: CorruptOrDamagedFileException
 second_title: GroupDocs.Conversion for .NET API Reference
 description: GroupDocs exception thrown when the file is corrupt or damaged
 type: docs
-weight: 940
+weight: 950
 url: /net/groupdocs.conversion.exceptions/corruptordamagedfileexception/
 ---
 

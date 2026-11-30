@@ -3,7 +3,7 @@ title: PdfDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents meta information of PDF document.
 type: docs
-weight: 2080
+weight: 2110
 url: /net/groupdocs.conversion.options.convert/pdfdocumentinfo/
 ---
 

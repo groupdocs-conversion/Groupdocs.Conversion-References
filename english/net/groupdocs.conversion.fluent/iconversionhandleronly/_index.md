@@ -3,7 +3,7 @@ title: IConversionHandlerOnly
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Fluent interface for setting only conversion handlers. The handlers are registered through IConversionHandlersStage./iconversionhandlersstage.
 type: docs
-weight: 1470
+weight: 1490
 url: /net/groupdocs.conversion.fluent/iconversionhandleronly/
 ---
 

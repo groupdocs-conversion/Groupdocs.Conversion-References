@@ -3,7 +3,7 @@ title: CadConvertOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for conversion to Cad type.
 type: docs
-weight: 1730
+weight: 1750
 url: /net/groupdocs.conversion.options.convert/cadconvertoptions/
 ---
 

@@ -26,6 +26,7 @@ The namespace provides members to instantiate and release output document, manag
 | [CsvDocumentInfo](./csvdocumentinfo) | Contains Csv document metadata |
 | [DiagramDocumentInfo](./diagramdocumentinfo) | Contains Diagram document metadata |
 | [DjVuDocumentInfo](./djvudocumentinfo) | Contains DjVu document metadata |
+| [DocLangDocumentInfo](./doclangdocumentinfo) | Contains DocLang document metadata. [`PagesCount`](../groupdocs.conversion.contracts/documentinfo/pagescount) is the page count of the Word document built from the DocLang document. |
 | [DocumentInfo](./documentinfo) | Provides base implementation for retrieving polymorphic document information |
 | [EmailDocumentInfo](./emaildocumentinfo) | Contains Email document metadata |
 | [Enumeration](./enumeration) | Generic enumeration class. |

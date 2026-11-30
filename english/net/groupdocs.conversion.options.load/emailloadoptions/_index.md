@@ -3,7 +3,7 @@ title: EmailLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading Email documents.
 type: docs
-weight: 2500
+weight: 2540
 url: /net/groupdocs.conversion.options.load/emailloadoptions/
 ---
 
@@ -48,6 +48,7 @@ public sealed class EmailLoadOptions : LoadOptions, ICustomCssStyleOptions,
 | [Format](../../groupdocs.conversion.options.load/emailloadoptions/format) { get; set; } | Input document file type. Is `null` until a format has been set, so test it for `null` rather than against [`Unknown`](../../groupdocs.conversion.filetypes/filetype/unknown), which it never equals. |
 | virtual [Format](../../groupdocs.conversion.options.load/loadoptions/format) { get; } | Input document file type. |
 | [MarginSettings](../../groupdocs.conversion.options.load/emailloadoptions/marginsettings) { get; set; } | Page margin settings |
+| [MergeAttachments](../../groupdocs.conversion.options.load/emailloadoptions/mergeattachments) { get; set; } | When converting an EML, EMLX or MSG message to PDF, merges the message body and its attachments into one PDF with a bookmark per part. Document-level PDF options such as PDF/A, password and page selection are applied to the merged PDF. Attachments that cannot be converted to PDF are skipped. Only PDF is supported as the target format when this option is enabled. Default is false |
 | [OrientationSettings](../../groupdocs.conversion.options.load/emailloadoptions/orientationsettings) { get; set; } | Page orientation settings |
 | [PageLayoutOptions](../../groupdocs.conversion.options.load/emailloadoptions/pagelayoutoptions) { get; set; } | Implements [`PageLayoutOptions`](../ipagelayoutoptions/pagelayoutoptions) |
 | [PreserveOriginalDate](../../groupdocs.conversion.options.load/emailloadoptions/preserveoriginaldate) { get; set; } | Defines whether need to keep original date header string in mail message when saving or not (Default value is true) |

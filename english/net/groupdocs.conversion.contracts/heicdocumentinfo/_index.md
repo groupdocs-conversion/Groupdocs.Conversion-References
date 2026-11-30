@@ -3,7 +3,7 @@ title: HeicDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Heic document metadata
 type: docs
-weight: 290
+weight: 300
 url: /net/groupdocs.conversion.contracts/heicdocumentinfo/
 ---
 

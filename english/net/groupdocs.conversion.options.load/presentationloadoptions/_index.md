@@ -3,7 +3,7 @@ title: PresentationLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading Presentation documents.
 type: docs
-weight: 2800
+weight: 2840
 url: /net/groupdocs.conversion.options.load/presentationloadoptions/
 ---
 

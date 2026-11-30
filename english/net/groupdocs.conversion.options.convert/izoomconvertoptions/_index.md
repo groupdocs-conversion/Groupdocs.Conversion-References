@@ -3,7 +3,7 @@ title: IZoomConvertOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Represents convert options that allows conversion to be performed with zoom options
 type: docs
-weight: 1940
+weight: 1970
 url: /net/groupdocs.conversion.options.convert/izoomconvertoptions/
 ---
 

@@ -3,7 +3,7 @@ title: TiffCompressionMethods
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Describes Tiff compression methods enumeration.
 type: docs
-weight: 2260
+weight: 2290
 url: /net/groupdocs.conversion.options.convert/tiffcompressionmethods/
 ---
 

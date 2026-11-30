@@ -3,7 +3,7 @@ title: IConversionConvertOrCompress
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Compress or convert
 type: docs
-weight: 1430
+weight: 1450
 url: /net/groupdocs.conversion.fluent/iconversionconvertorcompress/
 ---
 

@@ -3,7 +3,7 @@ title: PsdCompressionMethods
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Describes Psd compression methods.
 type: docs
-weight: 2200
+weight: 2230
 url: /net/groupdocs.conversion.options.convert/psdcompressionmethods/
 ---
 

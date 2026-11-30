@@ -3,7 +3,7 @@ title: LzipDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Lzip document metadata
 type: docs
-weight: 400
+weight: 410
 url: /net/groupdocs.conversion.contracts/lzipdocumentinfo/
 ---
 

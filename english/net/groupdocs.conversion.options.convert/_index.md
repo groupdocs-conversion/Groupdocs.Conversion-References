@@ -20,6 +20,7 @@ The namespace provides classes to specify additional options for document conver
 | [ConvertOptions](./convertoptions) | The general conversion options class. |
 | [ConvertOptions&lt;TFileType&gt;](./convertoptions-1) | Abstract generic conversion options class. |
 | [DiagramConvertOptions](./diagramconvertoptions) | Options for conversion to Diagram file type. |
+| [DocLangConvertOptions](./doclangconvertoptions) | Options for conversion to DocLang file types. |
 | [EBookConvertOptions](./ebookconvertoptions) | Options for conversion to EBook file type. |
 | [EmailConvertOptions](./emailconvertoptions) | Options for conversion to Email file type. |
 | [FinanceConvertOptions](./financeconvertoptions) | Options for conversion to finance type. |

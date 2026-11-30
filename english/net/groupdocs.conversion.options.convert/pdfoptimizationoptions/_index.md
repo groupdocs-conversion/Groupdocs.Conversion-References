@@ -3,7 +3,7 @@ title: PdfOptimizationOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Defines Pdf optimization options.
 type: docs
-weight: 2120
+weight: 2150
 url: /net/groupdocs.conversion.options.convert/pdfoptimizationoptions/
 ---
 

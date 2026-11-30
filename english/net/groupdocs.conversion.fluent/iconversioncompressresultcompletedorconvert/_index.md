@@ -3,7 +3,7 @@ title: IConversionCompressResultCompletedOrConvert
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Continuation after Compress.... Proceed with Convert register the compressedstream handler at the entry stage via WithEvents./iconversionsettings/withevents.
 type: docs
-weight: 1370
+weight: 1390
 url: /net/groupdocs.conversion.fluent/iconversioncompressresultcompletedorconvert/
 ---
 

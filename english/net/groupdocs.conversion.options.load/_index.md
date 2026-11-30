@@ -23,6 +23,7 @@ The namespace provides classes to specify additional options for document loadin
 | [CsvLoadOptions](./csvloadoptions) | Options for loading Csv documents. |
 | [DatabaseLoadOptions](./databaseloadoptions) | Options for loading database documents. |
 | [DiagramLoadOptions](./diagramloadoptions) | Options for loading Diagram documents. |
+| [DocLangLoadOptions](./doclangloadoptions) | Options for loading DocLang documents: bare DocLang markup (`.dclg`) or a DocLang archive (`.dclx`). |
 | [EBookLoadOptions](./ebookloadoptions) | Options for loading EBook documents. |
 | [EmailField](./emailfield) | Describes email fields enumeration |
 | [EmailLoadOptions](./emailloadoptions) | Options for loading Email documents. |

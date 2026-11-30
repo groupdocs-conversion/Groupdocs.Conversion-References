@@ -3,7 +3,7 @@ title: PersonalStorageLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading personal storage documents.
 type: docs
-weight: 2780
+weight: 2820
 url: /net/groupdocs.conversion.options.load/personalstorageloadoptions/
 ---
 

@@ -3,7 +3,7 @@ title: IExternalResourceHandler
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Decides for each resource a document asks an engine to load whether it is loaded skipped or supplied.
 type: docs
-weight: 2600
+weight: 2640
 url: /net/groupdocs.conversion.options.load/iexternalresourcehandler/
 ---
 

@@ -3,7 +3,7 @@ title: ConvertOptionsTFileType
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Abstract generic conversion options class.
 type: docs
-weight: 1770
+weight: 1790
 url: /net/groupdocs.conversion.options.convert/convertoptions-1/
 ---
 

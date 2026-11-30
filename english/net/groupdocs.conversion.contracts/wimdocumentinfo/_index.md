@@ -3,7 +3,7 @@ title: WimDocumentInfo
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Contains Wim document metadata
 type: docs
-weight: 740
+weight: 750
 url: /net/groupdocs.conversion.contracts/wimdocumentinfo/
 ---
 

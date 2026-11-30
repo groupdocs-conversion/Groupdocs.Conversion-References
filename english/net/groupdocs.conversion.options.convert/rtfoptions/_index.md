@@ -3,7 +3,7 @@ title: RtfOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for conversion to RTF file type.
 type: docs
-weight: 2230
+weight: 2260
 url: /net/groupdocs.conversion.options.convert/rtfoptions/
 ---
 

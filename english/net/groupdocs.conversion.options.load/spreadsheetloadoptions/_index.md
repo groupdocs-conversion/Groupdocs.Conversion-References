@@ -3,7 +3,7 @@ title: SpreadsheetLoadOptions
 second_title: GroupDocs.Conversion for .NET API Reference
 description: Options for loading Spreadsheet documents.
 type: docs
-weight: 2840
+weight: 2880
 url: /net/groupdocs.conversion.options.load/spreadsheetloadoptions/
 ---
 
